@@ -8,3 +8,10 @@ Stockpiler.dist
 .vs
 env*
 *.zip
+
+.idea
+.python-version
+__pycache__/
+build/
+dist/
+*.spec
